@@ -11,6 +11,8 @@ var (
 	AtomSearch             = staticAtom("search")
 	AtomSpecies            = staticAtom("species")
 	AtomUnscopables        = staticAtom("unscopables")
+	AtomDispose            = staticAtom("dispose")
+	AtomAsyncDispose       = staticAtom("asyncDispose")
 )
 
 var symbolCtorMethods = []builtinDef{
@@ -59,6 +61,8 @@ var wellKnownSymbols = [...]struct {
 	{AtomToPrimitive, SymToPrimitive},
 	{AtomToStringTag, SymToStringTag},
 	{AtomUnscopables, SymUnscopables},
+	{AtomDispose, SymDispose},
+	{AtomAsyncDispose, SymAsyncDispose},
 }
 
 func installSymbol(r *Realm) {

@@ -70,6 +70,8 @@ var (
 	SymToPrimitive        = wellKnownSymbol(staticAtom("Symbol.toPrimitive"))
 	SymToStringTag        = wellKnownSymbol(staticAtom("Symbol.toStringTag"))
 	SymUnscopables        = wellKnownSymbol(staticAtom("Symbol.unscopables"))
+	SymDispose            = wellKnownSymbol(staticAtom("Symbol.dispose"))
+	SymAsyncDispose       = wellKnownSymbol(staticAtom("Symbol.asyncDispose"))
 )
 
 // --- global symbol registry ---------------------------------------------------
